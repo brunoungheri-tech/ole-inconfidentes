@@ -1,0 +1,9 @@
+OLÉ Inconfidentes 3.0 — piloto técnico
+1. Criar projeto Supabase de testes e executar schema.sql no SQL Editor.
+2. Preencher config.js com URL do projeto e chave pública anon/publishable. Nunca usar service_role.
+3. Servir os arquivos por HTTPS (ou para teste local, python -m http.server 8000 nesta pasta). Abrir index.html pelo servidor.
+4. Configurar confirmação de e-mail e URLs de redirecionamento no Supabase Auth.
+5. Criar duas contas fictícias. Completar perfil. Pelo SQL Editor, inserir UUID da conta moderadora na tabela moderators.
+6. Testar envio, aprovação, recusa, acesso cruzado entre contas e consulta pública em Notícias. Verificar que dados privados não aparecem na view published.
+7. Antes de produção: revisar LGPD, base legal, retenção, direitos dos titulares, menores, segurança, acessibilidade, backups e testes de RLS. Não usar dados reais nesta fase.
+Limitações: não executado contra servidor real; anexos, recuperação de senha, edição de perfil, revisão de contribuições, dashboards e formulários específicos ainda pendentes. A publicação aprovada aparece em Notícias como lista piloto, não nos módulos específicos. Dependência externa do SDK Supabase via CDN.

@@ -1,0 +1,1 @@
+Configuração pública já preenchida. Não execute schema.sql novamente se as tabelas já foram criadas. Publique os arquivos juntos em hospedagem estática HTTPS. Configure Site URL e Redirect URLs em Authentication > URL Configuration. Use somente dados fictícios. A conexão real ainda precisa ser testada.
